@@ -1,2 +1,2 @@
 ## PORTFOLIO
-Ceci constitue mon portfolio
+Ceci est constitué de tous mes projets réalisés
